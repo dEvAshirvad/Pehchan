@@ -2,7 +2,7 @@
 // Admindashboard.js (Updated)
 // ================================
 
-const apiUrl = "https://localhost:7003/api/Childrecord";
+const apiUrl = "http://localhost:5001/api/Childrecord";
 
 const childrenList = document.getElementById("childrenList");
 const totalChildrenEl = document.getElementById("totalChildren");

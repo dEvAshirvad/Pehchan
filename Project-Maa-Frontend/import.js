@@ -1,7 +1,7 @@
 // ---------------------------
 // SETTINGS
 // ---------------------------
-const importApiUrl = "https://localhost:7003/api/Childrecord/ImportExcel"; 
+const importApiUrl = "http://localhost:5001/api/Childrecord/ImportExcel"; 
 // Change URL if needed
 
 // ------------------------------------

@@ -2,7 +2,7 @@
 // Ayushman Card Entry JS
 // ===============================
 
-const apiBase = "https://localhost:7003/api/Childrecord";
+const apiBase = "http://localhost:5001/api/Childrecord";
 let currentRCHID = null; // store RCHID for updating
 
 // ------------------------------------------

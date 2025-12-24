@@ -1,6 +1,6 @@
 // Admindashboard.js
 
-const apiUrl = "https://localhost:7003/api/Childrecord"; // Backend API URL
+const apiUrl = "http://localhost:5001/api/Childrecord"; // Backend API URL
 
 // DOM elements
 const childrenList = document.getElementById("childrenList");

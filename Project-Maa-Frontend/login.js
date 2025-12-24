@@ -1,4 +1,4 @@
-const apiUrl = "https://localhost:7003/api/UserLogin/login";
+const apiUrl = "http://localhost:5001/api/UserLogin/login";
 
 async function login() {
     const username = document.getElementById("username").value.trim();

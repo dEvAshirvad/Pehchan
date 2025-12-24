@@ -1,5 +1,5 @@
 // Base API URL
-const apiUrl = "https://localhost:7003/api/Userlogin";
+const apiUrl = "http://localhost:5001/api/Userlogin";
 
 // Get token from login (assumes you stored it after login)
 function getToken() {

@@ -44,7 +44,12 @@ builder.Services.AddSwaggerGen(c =>
 // 3. Add Database Context
 var conn = builder.Configuration.GetConnectionString("DefaultConnection");
 builder.Services.AddDbContext<PenchanContext>(o =>
-    o.UseMySql(conn, ServerVersion.AutoDetect(conn))
+    o.UseMySql(conn, ServerVersion.Parse("8.0.33-mysql"), options => 
+        options.EnableRetryOnFailure(
+            maxRetryCount: 5,
+            maxRetryDelay: TimeSpan.FromSeconds(30),
+            errorNumbersToAdd: null)
+    )
 );
 
 // 4. Register custom services
