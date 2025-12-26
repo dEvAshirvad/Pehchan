@@ -1,4 +1,4 @@
-const apiUrl = "http://localhost:5001/api/UserLogin/login";
+const apiUrl = "https://pehchanapi.rdmp.in/api/UserLogin/login";
 
 async function login() {
     const username = document.getElementById("username").value.trim();

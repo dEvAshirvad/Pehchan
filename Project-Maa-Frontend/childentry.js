@@ -1,6 +1,6 @@
 // childentry.js
 
-const apiUrl = "http://localhost:5001/api/Childrecord"; // Backend API URL
+const apiUrl = "https://pehchanapi.rdmp.in/api/Childrecord"; // Backend API URL
 
 // Get JWT token
 function getToken() {

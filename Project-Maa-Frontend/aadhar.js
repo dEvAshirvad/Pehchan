@@ -2,7 +2,7 @@
 // Aadhaar Entry JS
 // ===============================
 
-const apiBase = "http://localhost:5001/api/Childrecord";
+const apiBase = "https://pehchanapi.rdmp.in/api/Childrecord";
 let currentRCHID = null; // store RCH ID from fetched record
 
 // ------------------------------------------

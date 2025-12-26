@@ -2,7 +2,7 @@
 // Admindashboard.js (Updated)
 // ================================
 
-const apiUrl = "http://localhost:5001/api/Childrecord";
+const apiUrl = "https://pehchanapi.rdmp.in/api/Childrecord";
 
 const childrenList = document.getElementById("childrenList");
 const totalChildrenEl = document.getElementById("totalChildren");
