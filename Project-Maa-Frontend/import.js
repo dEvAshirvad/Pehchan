@@ -11,7 +11,7 @@ function checkLogin() {
     const token = localStorage.getItem("jwtToken");
     if (!token) {
         alert("Please login first.");
-        window.location.href = "index.html";
+        window.location.href = "login.html";
     }
 }
 
@@ -20,7 +20,7 @@ function checkLogin() {
 // ---------------------------
 function logout() {
     localStorage.clear();
-    window.location.href = "index.html";
+    window.location.href = "login.html";
 }
 
 // ---------------------------

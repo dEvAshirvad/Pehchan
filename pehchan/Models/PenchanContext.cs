@@ -18,11 +18,13 @@ public partial class PenchanContext : DbContext
 
     public virtual DbSet<Childrecord> Childrecords { get; set; }
 
+    public virtual DbSet<Motherschemerecord> Motherschemerecords { get; set; }
+
     public virtual DbSet<Userlogin> Userlogins { get; set; }
 
     protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
 #warning To protect potentially sensitive information in your connection string, you should move it out of source code. You can avoid scaffolding the connection string by using the Name= syntax to read it from configuration - see https://go.microsoft.com/fwlink/?linkid=2131148. For more guidance on storing connection strings, see https://go.microsoft.com/fwlink/?LinkId=723263.
-        => optionsBuilder.UseMySql("server=localhost;user=root;password=1111;database=penchan;port=3306", Microsoft.EntityFrameworkCore.ServerVersion.Parse("8.0.17-mysql"));
+        => optionsBuilder.UseMySql("server=localhost;port=3306;database=penchan;user=root;password=1111", Microsoft.EntityFrameworkCore.ServerVersion.Parse("8.0.17-mysql"));
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
@@ -57,6 +59,70 @@ public partial class PenchanContext : DbContext
             entity.Property(e => e.Mobileof).HasMaxLength(45);
             entity.Property(e => e.MotherName).HasMaxLength(100);
             entity.Property(e => e.RationCardNumber).HasMaxLength(45);
+            entity.Property(e => e.Sno)
+                .HasColumnType("int(11)")
+                .HasColumnName("SNo");
+            entity.Property(e => e.Village).HasMaxLength(100);
+        });
+
+        modelBuilder.Entity<Motherschemerecord>(entity =>
+        {
+            entity.HasKey(e => e.Rchid).HasName("PRIMARY");
+
+            entity.ToTable("motherschemerecord");
+
+            entity.Property(e => e.Rchid)
+                .ValueGeneratedNever()
+                .HasColumnType("bigint(30)")
+                .HasColumnName("RCHID");
+            entity.Property(e => e.Address).HasMaxLength(255);
+            entity.Property(e => e.AgeAsPerRegistration).HasPrecision(10, 2);
+            entity.Property(e => e.Anmname)
+                .HasMaxLength(100)
+                .HasColumnName("ANMName");
+            entity.Property(e => e.Ashaname)
+                .HasMaxLength(100)
+                .HasColumnName("ASHAName");
+            entity.Property(e => e.District).HasMaxLength(100);
+            entity.Property(e => e.Edd).HasColumnName("EDD");
+            entity.Property(e => e.HealthBlock).HasMaxLength(100);
+            entity.Property(e => e.HealthFacility).HasMaxLength(100);
+            entity.Property(e => e.HealthSubFacility).HasMaxLength(100);
+            entity.Property(e => e.HusbandName).HasMaxLength(100);
+            entity.Property(e => e.Jssy)
+                .HasColumnType("tinyint(4)")
+                .HasColumnName("JSSY");
+            entity.Property(e => e.Jsy)
+                .HasColumnType("tinyint(4)")
+                .HasColumnName("JSY");
+            entity.Property(e => e.Lmd).HasColumnName("LMD");
+            entity.Property(e => e.Mby)
+                .HasColumnType("tinyint(4)")
+                .HasColumnName("MBY");
+            entity.Property(e => e.Mmjy)
+                .HasColumnType("tinyint(4)")
+                .HasColumnName("MMJY");
+            entity.Property(e => e.MobileNo).HasMaxLength(45);
+            entity.Property(e => e.Mobileof).HasMaxLength(45);
+            entity.Property(e => e.MotherName).HasMaxLength(100);
+            entity.Property(e => e.Pmmvy)
+                .HasColumnType("tinyint(4)")
+                .HasColumnName("PMMVY");
+            entity.Property(e => e.RemarkJssy)
+                .HasMaxLength(255)
+                .HasColumnName("RemarkJSSY");
+            entity.Property(e => e.RemarkJsy)
+                .HasMaxLength(255)
+                .HasColumnName("RemarkJSY");
+            entity.Property(e => e.RemarkMby)
+                .HasMaxLength(255)
+                .HasColumnName("RemarkMBY");
+            entity.Property(e => e.RemarkMmjy)
+                .HasMaxLength(255)
+                .HasColumnName("RemarkMMJY");
+            entity.Property(e => e.RemarkPmmvy)
+                .HasMaxLength(255)
+                .HasColumnName("RemarkPMMVY");
             entity.Property(e => e.Sno)
                 .HasColumnType("int(11)")
                 .HasColumnName("SNo");

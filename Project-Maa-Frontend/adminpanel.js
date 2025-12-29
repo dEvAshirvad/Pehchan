@@ -178,3 +178,14 @@ function logout() {
 
 // Initialize
 document.addEventListener("DOMContentLoaded", renderUsers);
+
+// ------------------------------------------
+// 4️⃣ LOGIN CHECK
+// ------------------------------------------
+function checkLogin() {
+    const token = localStorage.getItem("jwtToken");
+    if (!token) {
+        alert("Session expired! Please login again.");
+        window.location.href = "login.html";
+    }
+}

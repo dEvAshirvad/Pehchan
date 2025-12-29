@@ -51,6 +51,7 @@ builder.Services.AddDbContext<PenchanContext>(o =>
 builder.Services.AddScoped<IChildrecord, ChildrecordService>();
  
 builder.Services.AddScoped<IUserLogin, UserLoginService>();
+builder.Services.AddScoped<IMotherschemerecord, MotherschemerecordService>();
 builder.Services.AddSingleton<ITokenService, TokenService>();
 
 // 5. Enable CORS

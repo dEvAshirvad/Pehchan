@@ -59,6 +59,57 @@ INSERT INTO `childrecord` VALUES (1,'Raipur(11)','TILDA(104)','SHC Khaprikala(24
 UNLOCK TABLES;
 
 --
+-- Table structure for table `motherschemerecord`
+--
+
+DROP TABLE IF EXISTS `motherschemerecord`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!50503 SET character_set_client = utf8mb4 */;
+CREATE TABLE `motherschemerecord` (
+  `SNo` int(11) NOT NULL,
+  `District` varchar(100) DEFAULT NULL,
+  `HealthBlock` varchar(100) DEFAULT NULL,
+  `HealthFacility` varchar(100) DEFAULT NULL,
+  `HealthSubFacility` varchar(100) DEFAULT NULL,
+  `Village` varchar(100) DEFAULT NULL,
+  `RCHID` bigint(30) NOT NULL,
+  `MotherName` varchar(100) DEFAULT NULL,
+  `HusbandName` varchar(100) DEFAULT NULL,
+  `Mobileof` varchar(45) DEFAULT NULL,
+  `MobileNo` varchar(45) DEFAULT NULL,
+  `AgeAsPerRegistration` decimal(10,2) DEFAULT NULL,
+  `MotherBirthDate` date DEFAULT NULL,
+  `Address` varchar(255) DEFAULT NULL,
+  `ANMName` varchar(100) DEFAULT NULL,
+  `ASHAName` varchar(100) DEFAULT NULL,
+  `RegistrationDate` date DEFAULT NULL,
+  `LMD` date DEFAULT NULL,
+  `EDD` date DEFAULT NULL,
+  `MBY` tinyint(4) DEFAULT NULL,
+  `RemarkMBY` varchar(255) DEFAULT NULL,
+  `JSY` tinyint(4) DEFAULT NULL,
+  `RemarkJSY` varchar(255) DEFAULT NULL,
+  `JSSY` tinyint(4) DEFAULT NULL,
+  `RemarkJSSY` varchar(255) DEFAULT NULL,
+  `PMMVY` tinyint(4) DEFAULT NULL,
+  `RemarkPMMVY` varchar(255) DEFAULT NULL,
+  `MMJY` tinyint(4) DEFAULT NULL,
+  `RemarkMMJY` varchar(255) DEFAULT NULL,
+  PRIMARY KEY (`RCHID`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+/*!40101 SET character_set_client = @saved_cs_client */;
+
+--
+-- Dumping data for table `motherschemerecord`
+--
+
+LOCK TABLES `motherschemerecord` WRITE;
+/*!40000 ALTER TABLE `motherschemerecord` DISABLE KEYS */;
+INSERT INTO `motherschemerecord` VALUES (11,'Raipur(11)','AARNG(100)','CHC Arang(65)','SHC Korasi(2071)','Korasi  (13336)',122002479762,'CHAITI VERMA','NAROTTAM VERMA','Wife','9344238448',35.57,'1990-04-11','BASTIPARA','Ashwani Kumar Sahu(ID-72201642)(MobNo.-8959266614)',' SUSHILA SAHU(ID-44030362)(MobNo.-9165525857)','2025-11-03','2025-07-14','2026-04-20',1,'hehe',NULL,NULL,1,'none',1,'None',1,'none'),(12,'Raipur(11)','AARNG(100)','CHC Arang(65)','SHC Korasi(2071)','Korasi  (13336)',122002479774,'LALITA DEWAGAN','NARENDR DEWAGAN','Others','9754015191',27.63,'1997-12-16','BASTIPARA','Ashwani Kumar Sahu(ID-72201642)(MobNo.-8959266614)','SANGEETA DEVI PATE(ID-44030358)(MobNo.-9009809144)','2025-08-01','2025-05-19','2026-02-23',1,'haha',1,'None',NULL,NULL,NULL,NULL,NULL,NULL),(13,'Raipur(11)','AARNG(100)','CHC Arang(65)','SHC Korasi(2071)','Korasi  (13336)',122002479811,'MADHU DHIWAR','HARISH DHIWER','Others','7722934749',27.33,'1998-01-09','BASTIPARA','Ashwani Kumar Sahu(ID-72201642)(MobNo.-8959266614)','SANGEETA DEVI PATE(ID-44030358)(MobNo.-9009809144)','2025-05-09','2025-02-26','2025-12-03',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),(4,'Raipur(11)','AARNG(100)','CHC Arang(65)','SHC Charaudahat(2387)','Khapri-2 (Khapri)  (13449)',122002504151,'JKAGESHWARI','MADHAV','Wife','9770676504',32.17,'1993-04-10','खपरी शीतला पारा','Smt. Uma Sahu(ID-6534)(MobNo.-9754250850)','JAYANTI SAHU(ID-44030191)(MobNo.-9399543975)','2025-06-10','2025-04-06','2026-01-11',0,'idk',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),(5,'Raipur(11)','AARNG(100)','PHC Reewa(483)','SHC Gujara (Parsada)(4863)','Gujra  (13460)',122002511334,'Rekha Nirmalkar','Nikesh Nirmalkar','Husband','9201369363',32.72,'1992-08-26','Gujra badtipara',' KULESWARI SAHU(ID-72193414)(MobNo.-8889111594)','chandrika miri(ID-44030007)(MobNo.-7354562098)','2025-05-15','2025-03-23','2025-12-28',NULL,NULL,0,'meri mrzi',NULL,NULL,NULL,NULL,NULL,NULL),(6,'Raipur(11)','AARNG(100)','PHC Reewa(483)','SHC Gujara (Parsada)(4863)','Sonpairi-3 (Sonpairi)  (13465)',122002511341,'TORAN PATLE','Dilesh Kumar','Relative','9165861166',37.37,'1988-04-10','sonpairy',' KULESWARI SAHU(ID-72193414)(MobNo.-8889111594)','yogani ghritlahare(ID-44030828)(MobNo.-9753690104)','2025-08-23','2025-05-30','2026-03-06',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),(7,'Raipur(11)','AARNG(100)','CHC Arang(65)','SHC Chorbhatti(5449)','Ghorbhatti  (13332)',122002511828,'RADHIKA VERMA','HIRA VERMA','Husband','9356381757',34.25,'1991-01-01','SADAK PARA ghorbhatti ','YASODA NISAD(ID-72224183)(MobNo.-8462809654)','SARASWATI SAHU (ID-44030414)(MobNo.-8120403656)','2025-04-01','2025-01-01','2025-10-08',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),(8,'Raipur(11)','AARNG(100)','CHC Arang(65)','SHC Chorbhatti(5449)','Chorbhatti  (13367)',122002511933,'ANUSUYA GAYAKWAD','DEV KUMAR','Wife','7724061524',37.67,'1988-03-06','chorbhatti','YASODA NISAD(ID-72224183)(MobNo.-8462809654)',' KUMARI BAI SAHU(ID-44030366)(MobNo.-9669459336)','2025-11-04','2025-08-08','2026-05-15',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),(14,'Raipur(11)','ABHANPUR(101)','PHC Champaran(472)','SHC Paragaon(2029)','Paragaon-2(Paragaon)  (13588)',122002515458,'DROPATI SONKAR','VIJAYA SONKAR','Husband','9340153188',32.50,'1993-03-03','paragaon','Smt. Savita Sarkar(ID-2548)(MobNo.-7974397489)','manisha sakare(ID-44020259)(MobNo.-7974713637)','2025-09-02','2025-06-10','2026-03-17',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),(10,'Raipur(11)','ABHANPUR(101)','PHC Champaran(472)','SHC Paragaon(2029)','Paragaon-2(Paragaon)  (13588)',122002515594,'Rani Dhruw','Babla Dhruw','Others','9201229646',29.47,'1995-12-13','paragaon','Smt. Savita Sarkar(ID-2548)(MobNo.-7974397489)','Yasoda Dewangan (ID-44020255)(MobNo.-9977599355)','2025-06-03','2025-03-15','2025-12-20',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL);
+/*!40000 ALTER TABLE `motherschemerecord` ENABLE KEYS */;
+UNLOCK TABLES;
+
+--
 -- Table structure for table `userlogin`
 --
 
@@ -80,7 +131,7 @@ CREATE TABLE `userlogin` (
 
 LOCK TABLES `userlogin` WRITE;
 /*!40000 ALTER TABLE `userlogin` DISABLE KEYS */;
-INSERT INTO `userlogin` VALUES (1,'admin','admin123','ADMIN'),(2,'user1','user123','USER'),(3,'Anmol','aaa','user');
+INSERT INTO `userlogin` VALUES (1,'admin','admin123','ADMIN'),(2,'user1','user123','USER');
 /*!40000 ALTER TABLE `userlogin` ENABLE KEYS */;
 UNLOCK TABLES;
 /*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
@@ -93,4 +144,4 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2025-12-18 11:59:04
+-- Dump completed on 2025-12-29 15:04:53

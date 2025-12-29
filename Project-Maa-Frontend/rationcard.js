@@ -160,7 +160,7 @@ function checkLogin() {
     const token = localStorage.getItem("jwtToken");
     if (!token) {
         alert("Session expired! Please login again.");
-        window.location.href = "index.html";
+        window.location.href = "login.html";
     }
 }
 
